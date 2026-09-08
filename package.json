@@ -1,0 +1,24 @@
+{
+  "name": "presentai-remote",
+  "version": "1.0.0",
+  "description": "PresentAI Remote - ESP32 Button & Clap Presentation Remote System",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "backend": "node backend/server.js",
+    "frontend": "npm --prefix frontend run dev",
+    "simulate:single-button": "node scripts/test_remote_simulator.js single_button",
+    "simulate:double-button": "node scripts/test_remote_simulator.js double_button",
+    "simulate:single-clap": "node scripts/test_remote_simulator.js single_clap",
+    "simulate:double-clap": "node scripts/test_remote_simulator.js double_clap"
+  },
+  "keywords": [
+    "esp32",
+    "clap-detection",
+    "presentation-remote",
+    "react",
+    "socket.io",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC"
+}
