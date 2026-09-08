@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "PresentAI Remote for Google Slides",
+  "version": "1.2.0",
+  "description": "Control Google Slides with claps and button presses from your ESP32 PresentAI Remote.",
+  "permissions": [
+    "tabs"
+  ],
+  "host_permissions": [
+    "http://localhost:5000/*",
+    "http://127.0.0.1:5000/*",
+    "https://docs.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://docs.google.com/presentation/*"
+      ],
+      "all_frames": true,
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
